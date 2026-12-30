@@ -63,6 +63,7 @@ Contributions welcome. Add links through pull requests or create an issue to sta
 - [Bestax - Storybook](https://bestax.io/storybook/)
 - [ElementsKit UI - Storybook](https://elements-kit.com/storybook/)
 - [Drydock - Design System](https://drydock.design/storybook/)
+- [Pegasus - Design System](https://www.pegasusdesignsystem.com/storybook)
 
 ## Tutorials
 
