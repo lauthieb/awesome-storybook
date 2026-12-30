@@ -63,6 +63,7 @@ Contributions welcome. Add links through pull requests or create an issue to sta
 - [Bestax - Storybook](https://bestax.io/storybook/)
 - [ElementsKit UI - Storybook](https://elements-kit.com/storybook/)
 - [Drydock - Design System](https://drydock.design/storybook/)
+- [Stencil Storybook Boilerplate](https://github.com/artursopelnik/stencil-storybook-boilerplate) - Monorepo starter for design systems with Stencil, Style Dictionary and Next.js SSR.
 
 ## Tutorials
 
